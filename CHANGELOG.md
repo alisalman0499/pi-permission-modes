@@ -6,6 +6,16 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+- **`/plan approve <mode>`** approves the pending plan into any defined mode,
+  not only `plan.approveMode`, with the same checks (plan unchanged since
+  shown, awaited switch, `perm-plan` entry, approval message). An unknown
+  mode is refused.
+- **`plan.approvePrompt`** (global, default `true`). `false` turns off the
+  end-of-run Accept/Decline prompt and the confirm on switching into the
+  approve mode, so another extension can show its own menu and approve with
+  `/plan approve [mode]`. Plans are still tracked and persisted.
+
 ## [2.7.2]
 
 ### Changed
